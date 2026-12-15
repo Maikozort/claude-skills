@@ -2,6 +2,8 @@
 
 Skills personales que usa Claude Code en cualquier proyecto: publicación (`publicar`, `copy`, `ficha-*`, `portada`, `analizar-video`), `watch`, Remotion, ponytail y otras.
 
+👉 **[Guía fácil de qué hace cada skill](GUIA-SKILLS.md)**
+
 ## Instalar en otro computador (Windows)
 
 ```bash
